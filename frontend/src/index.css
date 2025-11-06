@@ -1,0 +1,6 @@
+body { font-family: Arial, Helvetica, sans-serif; margin:0; padding:0; background:#f2f4f7; }
+.container { max-width:800px; margin:30px auto; padding:20px; background:#fff; border-radius:8px; box-shadow: 0 2px 6px rgba(0,0,0,0.05); }
+.topbar { display:flex; justify-content:space-between; align-items:center; padding-bottom:12px; border-bottom:1px solid #eee; }
+.post { border:1px solid #eee; padding:12px; border-radius:6px; margin-bottom:12px; background:#fafafa; }
+input, textarea { width:100%; padding:8px; margin:6px 0; border:1px solid #ddd; border-radius:4px; }
+button { padding:8px 12px; border:none; border-radius:6px; cursor:pointer; }
